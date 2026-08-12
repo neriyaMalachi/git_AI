@@ -2,12 +2,17 @@ def sum_numbers(a, b):
     return a + b
 
 
+def multiply_numbers(a, b):
+    return a * b
+
+
 def menu():
     # Loops until the user chooses to exit
     while True:
         print("\nMenu:")
         print("1. Sum two numbers")
-        print("2. Exit")
+        print("2. Multiply two numbers")
+        print("3. Exit")
         choice = input("Choose an option: ")
 
         if choice == "1":
@@ -15,6 +20,10 @@ def menu():
             b = float(input("Enter second number: "))
             print(f"Result: {sum_numbers(a, b)}")
         elif choice == "2":
+            a = float(input("Enter first number: "))
+            b = float(input("Enter second number: "))
+            print(f"Result: {multiply_numbers(a, b)}")
+        elif choice == "3":
             break
         else:
             print("Invalid option, try again.")
@@ -22,3 +31,5 @@ def menu():
 
 if __name__ == "__main__":
     menu()
+
+
